@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Your Kit - Rent A Kit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-toolbox"></i>
+                <span>Rent A Kit</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="index.html#featured">Featured</a></li>
+                <li><a href="index.html#community">Community</a></li>
+                <li><a href="index.html#how-it-works">How It Works</a></li>
+                <li><a href="index.html#testimonials">Reviews</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <div class="notification-wrapper">
+                    <button class="notification-bell" id="notification-bell" aria-label="Notifications">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge" id="notification-badge">0</span>
+                    </button>
+                    <div class="notification-dropdown hidden" id="notification-dropdown">
+                        <div class="notification-header">
+                            <h4>Notifications</h4>
+                            <button class="mark-all-read" id="mark-all-read">Mark all as read</button>
+                        </div>
+                        <div class="notification-list" id="notification-list"></div>
+                    </div>
+                </div>
+                <a href="signin.html" class="btn btn-outline">Sign In</a>
+                <a href="list-kit.html" class="btn btn-primary">List Your Kit</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- List Kit Page -->
+    <section class="list-kit-page">
+        <div class="list-kit-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+
+        <div class="list-kit-container">
+            <a href="index.html" class="back-home" style="display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem; color: var(--gray);">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back to Home</span>
+            </a>
+
+<div class="list-kit-header">
+                <h2>List Your Kit</h2>
+                <p>Earn extra income by renting or selling your items to the community</p>
+            </div>
+
+            <!-- Rent/Sell Toggle -->
+            <div class="listing-type-toggle">
+                <button type="button" class="listing-type-btn active" data-type="rent">
+                    <i class="fas fa-clock"></i> Rent
+                </button>
+                <button type="button" class="listing-type-btn" data-type="sell">
+                    <i class="fas fa-tag"></i> Sell
+                </button>
+                <div class="listing-type-slider"></div>
+            </div>
+
+            <form id="list-kit-form" class="list-kit-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="kit-name">Kit Name</label>
+                        <input type="text" id="kit-name" placeholder="e.g., Scientific Calculator" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="kit-category">Category</label>
+                        <select id="kit-category" required>
+                            <option value="">Select a category</option>
+                            <option value="Tools and Equipment">Tools and Equipment</option>
+                            <option value="Notes">Notes</option>
+                            <option value="Wearing Things">Wearing Things</option>
+                            <option value="Books">Books</option>
+                            <option value="Cooking Things">Cooking Things</option>
+                            <option value="Cooler and Others">Cooler and Others</option>
+                            <option value="Electronics">Electronics</option>
+                            <option value="Lab">Lab</option>
+                            <option value="Drawing Tools">Drawing Tools</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="kit-description">Description</label>
+                    <textarea id="kit-description" placeholder="Describe your kit, its condition, and what's included..." required></textarea>
+                </div>
+
+<div class="form-row">
+                    <div class="form-group" id="rent-price-group">
+                        <label for="kit-price">Price per Day (₹)</label>
+                        <input type="number" id="kit-price" placeholder="e.g., 15" min="1" required>
+                    </div>
+                    <div class="form-group" id="sell-price-group" style="display: none;">
+                        <label for="kit-sell-price">Sell Price (₹)</label>
+                        <input type="number" id="kit-sell-price" placeholder="e.g., 500" min="1">
+                    </div>
+                    <div class="form-group">
+                        <label for="kit-owner">Your Name</label>
+                        <input type="text" id="kit-owner" placeholder="e.g., Rahul Sharma" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="kit-email">Your Email</label>
+                        <input type="email" id="kit-email" placeholder="e.g., rahul@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="kit-contact">Contact Number</label>
+                        <input type="tel" id="kit-contact" placeholder="e.g., +91 98765 43210" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="kit-time">Available Time</label>
+                        <input type="text" id="kit-time" placeholder="e.g., 9:00 AM - 6:00 PM" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="kit-location">Pickup Location</label>
+                        <input type="text" id="kit-location" placeholder="e.g., Block A, Room 204, IIT Campus" required>
+                    </div>
+                </div>
+
+<button type="submit" class="btn btn-primary btn-auth" style="width: 100%; margin-top: 0.5rem;">
+                    <span id="submit-btn-text">List My Kit</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
+

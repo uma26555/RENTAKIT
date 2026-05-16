@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - Rent A Kit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="auth-page">
+    <!-- Auth Background -->
+    <div class="auth-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Notification Bell (fixed top-right for auth page) -->
+    <div class="auth-notification-wrapper">
+        <div class="notification-wrapper">
+            <button class="notification-bell" id="notification-bell" aria-label="Notifications">
+                <i class="fas fa-bell"></i>
+                <span class="notification-badge" id="notification-badge">0</span>
+            </button>
+            <div class="notification-dropdown hidden" id="notification-dropdown">
+                <div class="notification-header">
+                    <h4>Notifications</h4>
+                    <button class="mark-all-read" id="mark-all-read">Mark all as read</button>
+                </div>
+                <div class="notification-list" id="notification-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Home -->
+    <a href="index.html" class="back-home">
+        <i class="fas fa-arrow-left"></i>
+        <span>Back to Home</span>
+    </a>
+
+    <!-- Auth Container -->
+    <div class="auth-container">
+        <div class="auth-visual">
+            <div class="auth-visual-content">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-toolbox"></i>
+                    <span>Rent A Kit</span>
+                </a>
+                <h2>Welcome Back!</h2>
+                <p>Sign in to access thousands of tools, gear, and equipment from your community. Rent what you need, when you need it.</p>
+                <div class="auth-stats">
+                    <div class="auth-stat">
+                        <h3>5,000+</h3>
+                        <span>Kits Available</span>
+                    </div>
+                    <div class="auth-stat">
+                        <h3>10K+</h3>
+                        <span>Happy Renters</span>
+                    </div>
+                    <div class="auth-stat">
+                        <h3>4.9</h3>
+                        <span>Average Rating</span>
+                    </div>
+                </div>
+                <div class="visual-circle auth-circle">
+                    <i class="fas fa-handshake"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="auth-form-wrapper">
+            <div class="auth-form-container">
+                <!-- Toggle -->
+                <div class="auth-toggle">
+                    <button class="auth-toggle-btn active" data-form="signin">Sign In</button>
+                    <button class="auth-toggle-btn" data-form="signup">Sign Up</button>
+                    <div class="auth-toggle-slider"></div>
+                </div>
+
+                <!-- Sign In Form -->
+                <form id="signin-form" class="auth-form active">
+                    <h3>Sign In to Your Account</h3>
+                    <p class="auth-subtitle">Enter your details to access your account</p>
+
+                    <div class="form-group">
+                        <label for="signin-email">Email Address</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="signin-email" placeholder="you@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signin-password">Password</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="signin-password" placeholder="Enter your password" required>
+                            <button type="button" class="toggle-password" data-target="signin-password">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="remember-me">
+                            <span class="checkmark"></span>
+                            Remember me
+                        </label>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-auth">
+                        <span>Sign In</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                    <div class="auth-divider">
+                        <span>or continue with</span>
+                    </div>
+
+                    <div class="social-login">
+                        <button type="button" class="social-btn google">
+                            <i class="fab fa-google"></i>
+                            <span>Google</span>
+                        </button>
+                        <button type="button" class="social-btn facebook">
+                            <i class="fab fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Sign Up Form -->
+                <form id="signup-form" class="auth-form">
+                    <h3>Create Your Account</h3>
+                    <p class="auth-subtitle">Join our community of smart renters</p>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="signup-firstname">First Name</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="signup-firstname" placeholder="John" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-lastname">Last Name</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="signup-lastname" placeholder="Doe" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-email">Email Address</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="signup-email" placeholder="you@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="signup-password" placeholder="Create a password" required>
+                            <button type="button" class="toggle-password" data-target="signup-password">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="password-strength">
+                            <div class="strength-bar">
+                                <div class="strength-fill"></div>
+                            </div>
+                            <span class="strength-text">Password strength</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label terms">
+                            <input type="checkbox" id="agree-terms" required>
+                            <span class="checkmark"></span>
+                            I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-auth">
+                        <span>Create Account</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                    <div class="auth-divider">
+                        <span>or sign up with</span>
+                    </div>
+
+                    <div class="social-login">
+                        <button type="button" class="social-btn google">
+                            <i class="fab fa-google"></i>
+                            <span>Google</span>
+                        </button>
+                        <button type="button" class="social-btn facebook">
+                            <i class="fab fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pickup Card -->
+    <div class="pickup-card hidden" id="pickup-card">
+        <div class="pickup-card-inner">
+            <div class="pickup-header">
+                <div class="pickup-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="pickup-title-group">
+<h2>Pickup Details</h2>
+                    <p id="pickup-subtitle">Here is where you can collect your rental</p>
+                </div>
+            </div>
+            <div class="pickup-product">
+                <i class="fas fa-box"></i>
+                <span class="pickup-product-name">Product Name</span>
+            </div>
+            <div class="pickup-details">
+                <div class="pickup-detail">
+                    <i class="fas fa-user"></i>
+                    <div>
+                        <span class="label">Owner</span>
+                        <span class="value pickup-owner">Owner Name</span>
+                    </div>
+                </div>
+                <div class="pickup-detail">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="label">Contact</span>
+                        <span class="value pickup-contact">+91 00000 00000</span>
+                    </div>
+                </div>
+                <div class="pickup-detail">
+                    <i class="fas fa-map-pin"></i>
+                    <div>
+                        <span class="label">Location</span>
+                        <span class="value pickup-location">Location</span>
+                    </div>
+                </div>
+                <div class="pickup-detail">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <span class="label">Available Time</span>
+                        <span class="value pickup-time">Time</span>
+                    </div>
+                </div>
+            </div>
+            <div class="pickup-actions">
+                <a href="index.html" class="btn btn-primary">Done</a>
+                <a href="index.html#featured" class="btn btn-outline">Browse More</a>
+            </div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

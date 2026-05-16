@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent A Kit - Rent Anything, Anytime</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-toolbox"></i>
+                <span>Rent A Kit</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#community">Community</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <div class="notification-wrapper">
+                    <button class="notification-bell" id="notification-bell" aria-label="Notifications">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge" id="notification-badge">0</span>
+                    </button>
+                    <div class="notification-dropdown hidden" id="notification-dropdown">
+                        <div class="notification-header">
+                            <h4>Notifications</h4>
+                            <button class="mark-all-read" id="mark-all-read">Mark all as read</button>
+                        </div>
+                        <div class="notification-list" id="notification-list"></div>
+                </div>
+                <a href="signin.html" class="btn btn-outline">Sign In</a>
+                <a href="list-kit.html" class="btn btn-primary">List Your Kit</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+<div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-star"></i>
+                <span>Trusted by 10,000+ renters</span>
+            </div>
+            <h1 class="hero-title">
+                Rent Anything.<br>
+                <span class="gradient-text">Save Everything.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Access thousands of tools, gear, and equipment without the hefty price tag. 
+                Rent what you need, when you need it, from people in your community.
+            </p>
+            <div class="hero-search">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="What do you need to rent?">
+<button class="btn btn-primary">Search</button>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <h3>5,000+</h3>
+                    <p>Kits Available</p>
+                </div>
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Categories</p>
+                </div>
+                <div class="stat">
+<h3>4.9</h3>
+                    <p>Average Rating</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-card card-1">
+                <i class="fas fa-camera"></i>
+                <span>ROLLER SCALE</span>
+                <strong>3/day</strong>
+            </div>
+            <div class="floating-card card-2">
+                <i class="fas fa-campground"></i>
+                <span>FRENCH CURVE</span>
+                <strong>3/day</strong>
+            </div>
+            <div class="floating-card card-3">
+                <i class="fas fa-tools"></i>
+                <span>DRAFTER</span>
+                <strong>3/day</strong>
+            </div>
+            <div class="hero-main-visual">
+                <div class="visual-circle">
+<i class="fas fa-handshake"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Browse Categories</span>
+                <h2>What do you need?</h2>
+                <p>Explore our wide range of rental categories</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-category="Tools and Equipment">
+                    <div class="category-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>TOOLS AND EQUIPMENT</h3>
+                    <p>Kits available</p>
+                    <div class="category-hover">
+                        <span>Explore <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="category-card" data-category="Notes">
+                    <div class="category-icon">
+                        <i class="fas fa-sticky-note"></i>
+                    </div>
+                    <h3>NOTES</h3>
+                    <p>Notes available</p>
+                    <div class="category-hover">
+                        <span>Explore <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="category-card" data-category="Wearing Things">
+                    <div class="category-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>WEARING THINGS</h3>
+                    <p>Available</p>
+                    <div class="category-hover">
+                        <span>Explore <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="category-card" data-category="Books">
+                    <div class="category-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>BOOKS</h3>
+                    <p>Books available</p>
+                    <div class="category-hover">
+                        <span>Explore <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="category-card" data-category="Cooking Things">
+                    <div class="category-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>COOKING THINGS</h3>
+                    <p>Available</p>
+                    <div class="category-hover">
+                        <span>Explore <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="category-card" data-category="Cooler and Others">
+                    <div class="category-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3>COOLER AND OTHERS</h3>
+                    <p>Available</p>
+                    <div class="category-hover">
+                        <span>Explore <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Kits Section -->
+    <section id="featured" class="featured">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Popular Right Now</span>
+                <h2>Featured Kits</h2>
+                <p>Hand-picked by our community</p>
+                <div class="filter-status" id="category-filter-status" style="display:none;">
+                    <span id="filter-label"></span>
+                    <button class="btn btn-sm btn-outline" id="clear-category-filter">Clear Filter</button>
+                </div>
+            <div class="kits-grid">
+                <div class="kit-card">
+                    <div class="kit-image">
+                        <div class="kit-placeholder">
+                            <i class="fas fa-drafting-compass"></i>
+                        </div>
+<div class="kit-badge">Popular</div>
+                        <button class="kit-favorite"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="kit-content">
+                        <div class="kit-meta">
+                            <span class="kit-category">Drawing Tools</span>
+                            <div class="kit-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                        <h3>Drafter Set</h3>
+                        <p>Engineering drawing drafter with scales, protractor & attachments</p>
+                        <div class="kit-footer">
+                            <div class="kit-price">
+                                <strong>₹3</strong>
+                                <span>/day</span>
+                            </div>
+                            <div class="kit-actions">
+                                <button class="btn btn-primary btn-sm rent-now-btn">Rent Now</button>
+                                <button class="btn btn-sm buy-now-btn" data-price="150">Buy - ₹200</button>
+                            </div>
+                        </div>
+                </div>
+
+                <div class="kit-card">
+                    <div class="kit-image">
+                        <div class="kit-placeholder">
+                            <i class="fas fa-ruler-combined"></i>
+                        </div>
+                        <div class="kit-badge">Best Value</div>
+                        <button class="kit-favorite"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="kit-content">
+                        <div class="kit-meta">
+                            <span class="kit-category">Drawing Tools</span>
+                            <div class="kit-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                        <h3>Roller Scale Set</h3>
+                        <p>30cm roller scale, set square & protractor for precision drawing</p>
+                        <div class="kit-footer">
+                            <div class="kit-price">
+                                <strong>₹3</strong>
+                                <span>/day</span>
+                            </div>
+                            <div class="kit-actions">
+                                <button class="btn btn-primary btn-sm rent-now-btn">Rent Now</button>
+                                <button class="btn btn-sm buy-now-btn" data-price="120">Buy - ₹50</button>
+                            </div>
+                        </div>
+                </div>
+
+                <div class="kit-card">
+                    <div class="kit-image">
+                        <div class="kit-placeholder">
+                            <i class="fas fa-bezier-curve"></i>
+                        </div>
+                        <button class="kit-favorite"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="kit-content">
+                        <div class="kit-meta">
+                            <span class="kit-category">Drawing Tools</span>
+                            <div class="kit-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                            </div>
+                        <h3>French Curve Set</h3>
+                        <p>Set of 3 French curves for Engineering Graphics & design work</p>
+                        <div class="kit-footer">
+                            <div class="kit-price">
+                                <strong>₹3</strong>
+                                <span>/day</span>
+                            </div>
+                            <div class="kit-actions">
+                                <button class="btn btn-primary btn-sm rent-now-btn">Rent Now</button>
+                                <button class="btn btn-sm buy-now-btn" data-price="100">Buy - ₹70</button>
+                            </div>
+                        </div>
+                </div>
+
+                <div class="kit-card">
+                    <div class="kit-image">
+                        <div class="kit-placeholder">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <div class="kit-badge">New</div>
+                        <button class="kit-favorite"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="kit-content">
+                        <div class="kit-meta">
+                            <span class="kit-category">Electronics</span>
+                            <div class="kit-rating">
+                                <i class="fas fa-star"></i>
+                                <span>5.0</span>
+                            </div>
+<h3>Scientific Calculator</h3>
+                        <p>Casio FX-991ES Plus for exams, calculus & complex calculations</p>
+                        <div class="kit-footer">
+                            <div class="kit-price">
+                                <strong>₹5</strong>
+                                <span>/day</span>
+                            </div>
+                            <div class="kit-actions">
+                                <button class="btn btn-primary btn-sm rent-now-btn">Rent Now</button>
+                                <button class="btn btn-sm buy-now-btn" data-price="800">Buy - ₹700</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Listings Section -->
+    <section id="community" class="community-listings">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Community Picks</span>
+                <h2>Community Listings</h2>
+                <p>Rent kits listed by your peers</p>
+            </div>
+            <div class="kits-grid" id="community-grid">
+                <!-- Rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Simple Process</span>
+                <h2>How It Works</h2>
+                <p>Rent in 3 easy steps</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Browse & Find</h3>
+                    <p>Search through thousands of kits listed by verified owners near you.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Book & Pay</h3>
+                    <p>Select your rental dates, confirm the price, and pay securely online.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Pick Up & Use</h3>
+                    <p>Meet the owner, pick up your kit, and return it when you're done.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2>What Renters Say</h2>
+                <p>Trusted by thousands of happy users</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I needed a drafter for just one exam week. Renting it saved me hundreds! The owner was super helpful and the whole process was seamless."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Rahul Sharma</h4>
+                            <span>Engineering Student</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card featured">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Rent A Kit is a game-changer for college students. Instead of buying expensive lab equipment I only use twice a semester, I just rent it. Genius!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Priya Patel</h4>
+                            <span>Biotech Student</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Listing my old books and tools on Rent A Kit helped me earn some extra pocket money. The platform is so easy to use!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Amit Kumar</h4>
+                            <span>Senior, CSE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Renting?</h2>
+                <p>Join 10,000+ smart renters and start saving today. List your unused items and earn extra income.</p>
+                <div class="cta-buttons">
+                    <a href="list-kit.html" class="btn btn-white">List Your Kit</a>
+                    <a href="#featured" class="btn btn-outline-white">Browse Kits</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-toolbox"></i>
+                        <span>Rent A Kit</span>
+                    </a>
+                    <p>The smartest way to rent tools, gear, and equipment from your community.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Safety</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Get notified about new kits and exclusive deals.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p> Rent A Kit. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
